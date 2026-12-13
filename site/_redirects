@@ -1,0 +1,2 @@
+/signup   /login?mode=signup   302
+/app/     /app                 301
